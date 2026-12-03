@@ -22,10 +22,9 @@ export function Sidebar({ onClose }: { onClose?: () => void }) {
     { label: "Ads", href: "/ads" },
     { label: "Promo Codes", href: "/promo-codes" },
     { label: "Promo Usages", href: "/promo-usages" },
-    { label: "Privacy Policy", href: "/privacy-policy" },
   ];
 
-    const filteredNavItems = navItems.filter((item) => {
+  const filteredNavItems = navItems.filter((item) => {
     if (!isSuperAdmin && (item.label === "Admins" || item.label === "Payments")) {
       return false;
     }
@@ -62,11 +61,10 @@ export function Sidebar({ onClose }: { onClose?: () => void }) {
           <Link
             key={item.href}
             href={item.href}
-            className={`block px-4 py-3 rounded-lg transition ${
-              pathname === item.href
+            className={`block px-4 py-3 rounded-lg transition ${pathname === item.href
                 ? "bg-accent text-slate-900 font-medium"
                 : "text-gray-300 hover:bg-primary-light"
-            }`}
+              }`}
           >
             {item.label}
           </Link>
