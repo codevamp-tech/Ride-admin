@@ -21,6 +21,15 @@ const paymentSchema = new mongoose.Schema(
       type: Number,
       required: true,
     },
+    commissionAmount: {
+      type: Number,
+    },
+    driverAmount: {
+      type: Number,
+    },
+    paymentMethod: {
+      type: String,
+    },
     rideType: {
       type: String,
       required: true,
